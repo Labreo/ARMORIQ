@@ -1,0 +1,32 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.env
+
+# Database files
+*.db
+*.db-journal
+
+# Node / Javascript
+node_modules/
+dashboard/dist/
+dashboard/node_modules/
+.npm/
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# SWE Assignment documentation & scripts
+system_documentation.md
+recording_script.md

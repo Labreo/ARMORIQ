@@ -9,4 +9,4 @@ python-dotenv>=1.0.0
 aiofiles>=23.0.0
 openai>=1.0.0
 httpx>=0.24.0
-composio-core>=0.15.0
+composio>=0.15.0

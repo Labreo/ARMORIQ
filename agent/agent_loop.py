@@ -10,7 +10,7 @@ logger = logging.getLogger("AgentLoop")
 # In-memory conversation history store
 conversations: Dict[str, List[Any]] = {}
 
-POLICY_ENGINE_URL = "http://localhost:8001"
+POLICY_ENGINE_URL = os.environ.get("POLICY_ENGINE_URL", "http://localhost:8001").strip()
 
 class AgentLoop:
     def __init__(self, mcp_manager):
